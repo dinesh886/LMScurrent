@@ -32,6 +32,8 @@ const initialData = [
   { id: 12, test: "Test 12", owner: "Mark Johnson", status: "Published", lastModified: "1 day ago by You", duration: 60, description: "Sample test 12", instructions: "Follow instructions" },
 ]
 
+
+// Test Component Index page only tags realted functions implimented
 const TestIndex = () => {
   const [isModalOpen, setIsModalOpen] = useState(false)
   const [isShareModalOpen, setIsShareModalOpen] = useState(false)
@@ -602,7 +604,7 @@ const TestIndex = () => {
                 onClick={() => handleActionClick("delete", row)}
               >
                 <FaTrashAlt />
-                <span className="tooltip-text">Delete</span>
+                <span className="tooltip-text"> Delete</span>
               </button>
             </div>
           )}
